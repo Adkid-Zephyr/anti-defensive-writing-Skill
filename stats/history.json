@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "repository": "Adkid-Zephyr/anti-defensive-writing-Skill",
+  "clone_days": {
+    "2026-10-14": {
+      "count": 528,
+      "uniques": 320,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-15": {
+      "count": 487,
+      "uniques": 324,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-16": {
+      "count": 487,
+      "uniques": 291,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-17": {
+      "count": 389,
+      "uniques": 252,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-18": {
+      "count": 397,
+      "uniques": 255,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-19": {
+      "count": 690,
+      "uniques": 404,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-20": {
+      "count": 594,
+      "uniques": 385,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-21": {
+      "count": 695,
+      "uniques": 455,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-22": {
+      "count": 625,
+      "uniques": 374,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-23": {
+      "count": 513,
+      "uniques": 338,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-24": {
+      "count": 468,
+      "uniques": 307,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-25": {
+      "count": 555,
+      "uniques": 314,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-10-26": {
+      "count": 830,
+      "uniques": 428,
+      "last_observed_at": "2026-10-27T13:00:31.312562+00:00"
+    },
+    "2026-12-11": {
+      "count": 445,
+      "uniques": 315,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-12": {
+      "count": 371,
+      "uniques": 246,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-13": {
+      "count": 364,
+      "uniques": 232,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-14": {
+      "count": 567,
+      "uniques": 381,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-15": {
+      "count": 441,
+      "uniques": 285,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-16": {
+      "count": 429,
+      "uniques": 293,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-17": {
+      "count": 494,
+      "uniques": 315,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-18": {
+      "count": 389,
+      "uniques": 260,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-19": {
+      "count": 352,
+      "uniques": 249,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-20": {
+      "count": 341,
+      "uniques": 236,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-21": {
+      "count": 500,
+      "uniques": 371,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    },
+    "2026-12-22": {
+      "count": 508,
+      "uniques": 374,
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00"
+    }
+  },
+  "assets": {
+    "617026437": {
+      "name": "anti-defensive-writing-1.0.0.zip",
+      "tag": "plugin-v1.0.0",
+      "count": 1108,
+      "url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/releases/download/plugin-v1.0.0/anti-defensive-writing-1.0.0.zip",
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00",
+      "present_in_latest_release_scan": true,
+      "is_distribution": true
+    },
+    "617026439": {
+      "name": "SHA256SUMS",
+      "tag": "plugin-v1.0.0",
+      "count": 97,
+      "url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/releases/download/plugin-v1.0.0/SHA256SUMS",
+      "last_observed_at": "2026-12-24T21:42:06.644547+00:00",
+      "present_in_latest_release_scan": true,
+      "is_distribution": false
+    }
+  },
+  "updated_at": "2026-12-24T21:42:06.644547+00:00",
+  "latest_clone_window": {
+    "count": 6204,
+    "uniques": 3506,
+    "clones": [
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
+        "count": 470,
+        "uniques": 322
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00Z",
+        "count": 533,
+        "uniques": 317
+      },
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "count": 445,
+        "uniques": 315
+      },
+      {
+        "timestamp": "2026-12-12T00:00:00Z",
+        "count": 371,
+        "uniques": 246
+      },
+      {
+        "timestamp": "2026-12-13T00:00:00Z",
+        "count": 364,
+        "uniques": 232
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 567,
+        "uniques": 381
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 441,
+        "uniques": 285
+      },
+      {
+        "timestamp": "2026-12-16T00:00:00Z",
+        "count": 429,
+        "uniques": 293
+      },
+      {
+        "timestamp": "2026-12-17T00:00:00Z",
+        "count": 494,
+        "uniques": 315
+      },
+      {
+        "timestamp": "2026-12-18T00:00:00Z",
+        "count": 389,
+        "uniques": 260
+      },
+      {
+        "timestamp": "2026-12-19T00:00:00Z",
+        "count": 352,
+        "uniques": 249
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 341,
+        "uniques": 236
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 500,
+        "uniques": 371
+      },
+      {
+        "timestamp": "2026-12-22T00:00:00Z",
+        "count": 508,
+        "uniques": 374
+      }
+    ]
+  }
+}
