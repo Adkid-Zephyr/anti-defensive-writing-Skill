@@ -1,17 +1,17 @@
 # 下载与克隆统计 / Download and clone statistics
 
-Last collected (UTC): 2026-10-27T13:00:31.312562+00:00
+Last collected (UTC): 2026-12-24T21:42:06.644547+00:00
 
 | 指标 / Metric | 数值 / Count |
 | --- | ---: |
-| 已保存日期的克隆累计 / Archived daily clones | 7,258 |
-| 最近 API 窗口克隆 / Latest API window clones | 7,911 |
-| 最近窗口独立克隆者 / Window unique cloners | 4,062 |
-| 已观测发布 ZIP 下载 / Observed release ZIP downloads | 290 |
+| 已保存日期的克隆累计 / Archived daily clones | 12,459 |
+| 最近 API 窗口克隆 / Latest API window clones | 6,204 |
+| 最近窗口独立克隆者 / Window unique cloners | 3,506 |
+| 已观测发布 ZIP 下载 / Observed release ZIP downloads | 1,108 |
 
-Archived daily range: 2026-10-14 — 2026-10-26 (UTC); 13 recorded days.
+Archived daily range: 2026-10-14 — 2026-12-22 (UTC); 25 recorded days.
 
-Missing dates inside range: none.
+Missing dates inside range: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10.
 
 累计克隆仅覆盖保存的日期，不代表仓库上线以来的全部下载。最早窗口边界日和当天不纳入日累计；缺失日期不当作零。
 Historical clones before collection are unknown. The oldest boundary day and current day are excluded from the daily archive; missing dates are not zero.
@@ -29,5 +29,5 @@ No usage tracking. Source archives, raw files, copy/paste and unreported third-p
 
 | Asset ID | File | Downloads | Present |
 | --- | --- | ---: | --- |
-| 617026437 | anti-defensive-writing-1.0.0.zip | 290 | True |
-| 617026439 | SHA256SUMS | 11 | True |
+| 617026437 | anti-defensive-writing-1.0.0.zip | 1108 | True |
+| 617026439 | SHA256SUMS | 97 | True |
